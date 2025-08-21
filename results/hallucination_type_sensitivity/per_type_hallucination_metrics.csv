@@ -1,0 +1,5 @@
+type,support,TP,FN,FP_restricted,precision_restricted,recall,f1,avg_factuality_all,avg_factuality_TP
+number,117,105,12,39,0.7292,0.8974,0.8046,0.7281,0.7312
+date,77,64,13,39,0.6214,0.8312,0.7111,0.7338,0.7187
+abstract,162,115,47,39,0.7468,0.7099,0.7278,0.741,0.7282
+temporal,6,4,2,39,0.093,0.6667,0.1633,0.6759,0.6647

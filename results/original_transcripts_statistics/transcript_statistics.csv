@@ -1,0 +1,5 @@
+Filename,Number of Turns,Total Tokens,Average Turn Length,Max Turn Length
+t1.txt,113,4037,35.73,148
+t2.txt,212,10408,49.09,467
+t3.txt,121,4217,34.85,168
+t4.txt,172,8076,46.95,324

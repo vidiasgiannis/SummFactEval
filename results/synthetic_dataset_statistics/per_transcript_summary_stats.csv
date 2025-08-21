@@ -1,0 +1,5 @@
+transcript,total_chunks,avg_silver_len,avg_halluc_len,max_silver_len,max_halluc_len,min_silver_len,min_halluc_len
+t1_chunks_with_narrative_context,37,48.91891891891892,49.270270270270274,99,100,11,11
+t2_chunks_with_narrative_context,70,57.41428571428571,57.57142857142857,121,121,18,16
+t3_chunks_with_narrative_context,39,46.69230769230769,46.87179487179487,84,84,4,4
+t4_chunks_with_narrative_context,53,48.283018867924525,48.716981132075475,119,119,5,5

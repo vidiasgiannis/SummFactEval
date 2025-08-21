@@ -1,0 +1,3 @@
+document_id,num_chunks,num_claims_total,num_factual_claims,factual_claim_avg_micro,factual_claim_avg_macro_chunk,factual_rate
+labeled,199,905,365,0.5118,0.5219,0.4033
+ALL,199,905,365,0.5118,0.5219,0.4033
